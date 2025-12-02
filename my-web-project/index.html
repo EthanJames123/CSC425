@@ -14,9 +14,21 @@
         <button onclick="location.href='about.html'">About</button>
         <button onclick="location.href='contact.html'">Contact</button>
         <button onclick="location.href='register.html'">Register</button>
+                <button id="generateChallengeBtn">Generate AI Challenge</button>
     </main>
+    
+        <!-- AI Challenge Modal -->
+        <div id="aiModal" class="modal" aria-hidden="true" style="display:none">
+            <div class="modal-content">
+                <button id="aiModalClose" class="close">×</button>
+                <h3>AI Generated Challenge</h3>
+                <pre id="aiModalContent" style="white-space:pre-wrap">No content yet</pre>
+            </div>
+        </div>
     <footer>
         <p>&copy; 2023 My Web Project</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

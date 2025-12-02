@@ -1,0 +1,10 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`challenge prompt snapshot 1`] = `"Create a medium practice challenge about graphs. Provide: 1) A short description, 2) Input/output specification, 3) A sample input and sample output. Keep it concise. Seed:s1"`;
+
+exports[`feedback prompt snapshot 1`] = `
+"Provide constructive feedback, point out errors, suggest improvements, and give a sample corrected version if applicable.
+
+Submission:
+function sum(a,b){return a+b}"
+`;
